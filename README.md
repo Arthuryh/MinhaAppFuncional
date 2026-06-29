@@ -64,12 +64,12 @@ Durante o desenvolvimento desta aplicação, os seguintes conceitos foram implem
 1. **Clone o repositório:**
    
 ```bash
-   git clone https://github.com/Arthuryh/MinhaAppFuncional.git
+   git clone https://github.com/Arthuryh/AplicacaoCadastroAlunos.git
 ```
 
 2. **Navegue até a pasta do projeto:**
 ```bash
-  cd MinhaAppFuncional\src\AppMvcFuncional
+  cd AplicacaoCadastroAlunos\src\AppMvcFuncional
 ```
 3. **Restaure as dependências do .NET:**
 ```bash
@@ -86,7 +86,7 @@ Durante o desenvolvimento desta aplicação, os seguintes conceitos foram implem
   dotnet run
 ```
 
-6. **Acesse a aplicação no seu navegador em http://localhost:5000 (ou a porta informada no terminal).**
+6. **Acesse a aplicação no seu navegador em http://localhost:5252 (ou a porta informada no terminal).**
 
 ## 📚 Sobre o Curso
 Aplicação gerada com base na ementa [Fundamentos do ASP.NET MVC](https://desenvolvedor.io/curso/fundamentos-do-asp-net-mvc), da plataforma [Desenvolvedor.io](https://desenvolvedor.io/)   que aborda desde a introdução ao padrão, passando pela anatomia do projeto, até a entrega de uma aplicação funcional completa utilizando Scaffolding, múltiplos ambientes (Development, Production) e recursos avançados do framework.
